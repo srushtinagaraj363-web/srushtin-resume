@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Student Registration Form</h1>
+<form id="regForm" action="submit.php" method="post" novalidate>
+  <label for="name">Full name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="usn">USN</label>
+  <input type="text" id="usn" name="usn" required>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="phone">Phone (10 digits)</label>
+  <input type="tel" id="phone" name="phone" required>
+  <label for="dob">Date of birth</label>
+  <input type="date" id="dob" name="dob" required>
+  <fieldset>
+    <legend>Gender</legend>
+    <label><input type="radio" name="gender" value="Female" required> Female</label>
+    <label><input type="radio" name="gender" value="Male"> Male</label>
+    <label><input type="radio" name="gender" value="Other"> Other</label>
+  </fieldset>
+  <label for="branch">Branch</label>
+  <select id="branch" name="branch" required>
+    <option value="">Select</option>
+    <option>Computer Science and Engineering</option>
+    <option>Information Science and Engineering</option>
+    <option>Electronics and Communication Engineering</option>
+    <option>Mechanical Engineering</option>
+    <option>Civil Engineering</option>
+  </select>
+  <label for="address">Address</label>
+  <textarea id="address" name="address" rows="3" required></textarea>
+  <p id="error" role="alert"></p>
+  <button type="submit">Register</button>
+</form>
+</main>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
